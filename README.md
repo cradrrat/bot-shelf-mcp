@@ -1,6 +1,6 @@
 # Bot Shelf MCP connector
 
-Search [Bot Shelf](https://botshelf.dev), an independent directory of 11,000+ community Grok Bots, from any MCP client. Describe a job in plain words and get bots that fit, each with its creator credited and a link that adds it in Grok.
+Search [Bot Shelf](https://botshelf.dev), an independent directory of 11,000+ community Grok Bots in eight languages, from any MCP client. Describe a job in plain words, in any of those languages, and get bots that fit, each with its creator credited and a link that adds it in Grok.
 
 ```
 https://mcp.botshelf.dev/mcp
@@ -16,7 +16,7 @@ Remote server over streamable HTTP. No account or API key needed. It's free and 
 | `get_bot` | One bot's full listing, from its x.ai/bot share link or its Bot Shelf page. |
 | `latest` | The bots most recently added to Bot Shelf. |
 | `list_categories` | The categories, with how many bots each has. |
-| `suggest_bot` | Suggests a Grok Bot for Bot Shelf. A person reviews every suggestion before it's listed. |
+| `suggest_bot` | Suggests a Grok Bot for Bot Shelf. Every suggestion is checked for scams, malware and harmful content before it's listed. |
 
 ## Add it to Grok Bot
 
@@ -58,7 +58,7 @@ This repository is an Agent Plugins v1 package: `plugin.json`, `mcp.json` and `s
 
 ## What it sends where
 
-Every tool call goes to `https://mcp.botshelf.dev/mcp`, which Bot Shelf runs on Cloudflare. Searches and lookups only read the public directory. `suggest_bot` sends the link you give it, plus an optional note and name, to a review queue, where it's kept for up to 30 days until a person reviews it. Searches aren't stored. Cloudflare rate-limits calls by IP address, and Bot Shelf doesn't keep those addresses. No account, key or stored credential is involved.
+Every tool call goes to `https://mcp.botshelf.dev/mcp`, which Bot Shelf runs on Cloudflare. Searches and lookups only read the public directory. `suggest_bot` sends the link you give it, plus an optional note and name, to a review queue, where it's kept for up to 30 days until it's checked. Searches aren't stored. Cloudflare rate-limits calls by IP address, and Bot Shelf doesn't keep those addresses. No account, key or stored credential is involved.
 
 ## Plain files
 
@@ -66,9 +66,11 @@ Prefer files to a connector? See [botshelf.dev/llms.txt](https://botshelf.dev/ll
 
 ## $SHELF
 
-A community coin named after Bot Shelf, on Solana. It carries no claim on the site, no revenue and no say over what gets listed. Listing a bot is free and a person reviews every one.
+A community coin named after Bot Shelf, on Solana. It carries no claim on the site, no revenue and no say over what gets listed. Listing a bot is free. Every bot is checked for scams, malware and harmful content before it's listed.
 
+```
 2g3NFpebwCV6Abz7AhmVC4xmsaczQXbqxHV4Khy4pump
+```
 
 This address and the [pinned post on @cradrrat](https://x.com/cradrrat/status/2123947442756559151) are the only places it's published. Details: [botshelf.dev/token](https://botshelf.dev/token/)
 
